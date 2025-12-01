@@ -1,0 +1,26 @@
+body {
+    background: radial-gradient(circle at top, #050510 0%, #000 55%, #000 100%);
+    margin: 0;
+    overflow: hidden;
+    touch-action: manipulation;
+}
+
+#flowerCanvas {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+}
+
+.instructions {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2em;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #ffffff;
+    letter-spacing: 0.04em;
+    text-shadow: 0 0 14px rgba(255, 255, 255, 0.7);
+    pointer-events: none;
+    z-index: 10;
+}
